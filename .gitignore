@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+*.sqlite
+*.db
+.DS_Store
+rootfs/rootfs.ext4
+vm_manager/*.sock
+vm_manager/*.json
+logs/

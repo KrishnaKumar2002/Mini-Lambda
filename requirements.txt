@@ -1,0 +1,4 @@
+fastapi==0.109.0
+uvicorn[standard]==0.23.2
+pydantic==2.10.16
+httpx==0.24.3
